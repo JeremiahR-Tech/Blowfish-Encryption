@@ -56,3 +56,7 @@ message = bf.decrypt(ciphertext)
 
 The ciphertext must be 64 bits long (16 hexidecimal characters). The decrypted plaintext message will then be returned as a string of hexidecimal bytes.
 
+## Authors
+
+Quynh Nguyen
+Jeremiah Richard
